@@ -4,9 +4,9 @@
   "prefillPrompt": "What should I fix in my Google Ads campaigns?",
   "ctaButtonText": "Connect my ad accounts",
   "hero": {
-    "headline": "Claude is smart. Toffu knows your campaigns.",
+    "headline": "Claude is smart. Toffu is built for your campaigns.",
     "headlineMuted": "Connected in 5 minutes, no setup.",
-    "subhead": "Claude can't see your ad accounts. Toffu connects to Google Ads, Meta, and GA4 out of the box. Ask what to fix. It fixes it."
+    "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval."
   },
   "demo": [
     {
@@ -31,32 +31,32 @@
     }
   ],
   "findings": {
-    "kicker": "The problem with Claude for ads",
-    "title": "Claude doesn't know your campaigns exist.",
+    "kicker": "Claude for ads: what you build yourself",
+    "title": "Claude can reach your ad accounts. The rest is on you.",
     "items": [
       {
-        "title": "No account access",
-        "desc": "Claude has no connection to Google Ads, Meta, or GA4. Every session starts from zero. You paste data. It responds. Then it forgets."
+        "title": "One connector per platform",
+        "desc": "Claude reaches Google Ads, Meta and GA4 through connectors you pick, connect and keep working. Toffu has them built in, in one place."
       },
       {
-        "title": "Manual context every time",
-        "desc": "To get useful output from Claude, you need to export data, write a prompt, paste it in, and interpret the response. That's not a workflow. That's extra work."
+        "title": "Context you rebuild",
+        "desc": "Targets, naming rules and what changed last week live in your prompts and projects. Toffu keeps them per workspace, across every session."
       },
       {
-        "title": "Advice only, no execution",
-        "desc": "Even when Claude gives good recommendations, it can't act on them. You still have to go into the platform, find the right setting, and make the change."
+        "title": "Guardrails you write",
+        "desc": "What a connector may change depends on the connector. In Toffu every change to an ad account waits for your approval first."
       },
       {
-        "title": "No campaign history",
-        "desc": "Claude doesn't know what changed last week, what you tested last month, or what your CPA target is. Toffu remembers everything across every session."
+        "title": "No checks between chats",
+        "desc": "Claude works when you open a chat. Toffu runs daily or weekly checks on its own and tells you when something breaks."
       },
       {
-        "title": "No integrations",
-        "desc": "Claude works on text you give it. Toffu is connected to your stack: Google Ads, Meta Ads, GA4, Search Console, and more. Live data, every time."
+        "title": "One workspace per client",
+        "desc": "Running ads for several clients? Each gets its own Toffu workspace with its own accounts, history and rules, so nothing mixes."
       },
       {
-        "title": "You still do the work",
-        "desc": "Claude makes you smarter. Toffu makes you faster. It pulls the data, finds the problem, and executes the fix, without you leaving the chat."
+        "title": "Keep Claude if you like it",
+        "desc": "Toffu is in Claude's connector directory. Add it, and your Toffu workspace, accounts and rules work from inside Claude."
       }
     ]
   },
@@ -103,8 +103,8 @@
   },
   "faq": [
     {
-      "question": "Can't I just use Claude with a copy-pasted export?",
-      "answer": "You can, but it's slow, manual, and you lose context the moment you close the tab. Toffu is connected to your live accounts, so you never start from scratch."
+      "question": "Can't I just connect Claude to my ad accounts?",
+      "answer": "Yes. Claude has connectors for Google Ads, Meta and GA4. You then set up the context, the approval rules and the recurring checks yourself. Toffu ships with all of that, and you can also add Toffu to Claude as a connector."
     },
     {
       "question": "What platforms does Toffu connect to?",
@@ -125,14 +125,21 @@
   ],
   "finalCta": {
     "title": "Your campaigns are running right now.",
-    "subhead": "Toffu can read them in 60 seconds and tell you exactly what to fix. Claude can't."
+    "subhead": "Toffu can read them in 60 seconds and tell you exactly what to fix, with nothing to set up."
   },
   "seo": {
     "title": "Claude vs Toffu for Ad Management | Toffu AI",
-    "description": "Claude is smart but it can't see your ad accounts. Toffu connects to Google Ads, Meta, and GA4 out of the box. Ask what to fix. It fixes it.",
-    "keywords": ["claude vs toffu", "ai for google ads", "ai ad management", "toffu ai", "claude for marketing", "ai marketing tool"],
+    "description": "Claude can connect to ad accounts, but you set up the connectors, rules and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work.",
+    "keywords": [
+      "claude vs toffu",
+      "ai for google ads",
+      "ai ad management",
+      "toffu ai",
+      "claude for marketing",
+      "ai marketing tool"
+    ],
     "ogTitle": "Claude needs setup. Toffu doesn't.",
-    "ogDescription": "Toffu connects to your ad accounts out of the box. No exports, no prompts, no manual work. Just ask what to fix.",
+    "ogDescription": "Toffu comes with your ad accounts, approvals and daily checks ready. No connectors to assemble. Just ask what to fix.",
     "ogImage": "/og.png"
   }
 }

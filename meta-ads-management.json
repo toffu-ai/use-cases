@@ -81,7 +81,7 @@
   "afterSection": {
     "kicker": "AFTER YOU CONNECT",
     "title": "What Toffu does on day one.",
-    "subhead": "Most accounts surface $3,000 to $15,000 in recoverable spend in the first session.",
+    "subhead": "The first session reads the whole account and lists what to fix, with the spend behind each item.",
     "items": [
       {
         "title": "Full account diagnosis",

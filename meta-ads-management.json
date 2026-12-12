@@ -1,150 +1,149 @@
 {
   "slug": "meta-ads-management",
   "signupUrl": "/account/sign-up",
-  "prefillPrompt": "Connect my Meta Ads account and show me how you can improve my campaigns",
-  "ctaButtonText": "Connect Meta Ads and see it live",
+  "prefillPrompt": "Connect my Meta Ads account. Review the last 30 days against my target CPA and propose what to pause and where to move the budget. Do not apply anything.",
+  "ctaButtonText": "Connect Meta Ads and run this review",
   "hero": {
-    "headline": "Your Meta Ads could perform a lot better.",
-    "headlineMuted": "Toffu shows you exactly how. Then does it.",
-    "subhead": "Connect your Meta Ads account. Toffu reads every campaign, ad set, and ad. It finds what's underperforming, builds new ads, and manages your budget, while you stay in control."
+    "headline": "An AI Meta Ads manager that shows its numbers.",
+    "headlineMuted": "It finds the ad sets and ads that miss your CPA target. Nothing changes until you approve it.",
+    "subhead": "Connect your Meta Ads account and ask in plain English. Toffu pulls spend, purchases, CPA, CTR and frequency by campaign, ad set and ad, then proposes the pause or the budget shift with the arithmetic. Below is a real run on a sample account with simulated data."
   },
   "demo": [
     {
       "role": "user",
-      "content": "Connect my Meta Ads and tell me what you see",
+      "content": "On my Meta Ads account, review the last 30 days. Target CPA is $45. List the campaigns and ad sets with spend, purchases, CPA and frequency. Name the ad sets that miss the target CPA, any ad set with frequency over 4, and the 3 best and 3 worst ads by CTR. Then propose which ad sets to pause and how to shift their budget. Do not apply anything.",
       "delay": 0
     },
     {
       "role": "tool",
-      "content": "Connecting to Meta Ads API...",
+      "content": "Reading insights at ad set and ad level, Nov 12 – Dec 11, 2026...",
       "delay": 800
     },
     {
       "role": "tool",
-      "content": "Reading 54 ad sets across 14 campaigns, last 30 days...",
+      "content": "Computing purchases, CPA and CTR for 3 ad sets and 8 ads...",
       "delay": 2200
     },
     {
       "role": "assistant",
-      "content": "**Meta Ads Overview, Last 30 Days**\nSpend: $31,400 | Purchases: 408 | Average CPA: $77\n\n---\n\n**3 things I found immediately:**\n\n1. **Ad Set \"Broad - Cold Traffic\"** spent **$4,200** with 11 purchases. CPA $381, your target is $60. Has been running 22 days. I can pause it and reallocate budget to your top ROAS ad set.\n\n2. **6 ads have CTR below 0.6%** (account average: 1.8%). These are dragging Quality Score and raising your CPMs. I drafted 3 replacement ads based on your top performer's structure.\n\n3. **Your retargeting campaign has no frequency cap.** Average frequency is 9.2. Audience is fully saturated. I can add a cap of 3 per week and create a fresh creative rotation.\n\n---\n\n**I can do all of this now:**\n- Pause the 4 underperforming ad sets ($6,800 of spend protected)\n- Launch the 3 new ads I drafted\n- Fix the frequency cap and rotate creative\n\nSay \"do it\" and I'll execute. You'll approve each change before it goes live.",
+      "content": "**Meta Ads, Nov 12 – Dec 11, 2026** (sample account, simulated data). Purchases are omni_purchase. Target CPA: $45.\n\n| Campaign / Ad set | Status | Spend | Purchases | CPA | Freq |\n|---|---|---|---|---|---|\n| Prospecting Advantage+ / Broad 25-55 US | **Paused** | $13,969 | 477 | $29.28 | 2.55 |\n| Retargeting DPA / Broad 25-55 US | Active | $4,048 | 247 | $16.39 | 3.20 |\n| End of Season Sale / Broad 25-55 US | Active | $3,639 | 70 | **$51.99** | 1.83 |\n\nTotal: $21,656 for 794 purchases, a blended CPA of $27.3.\n\n**Misses target CPA:** End of Season Sale, at $52 (15% over).\n**Frequency over 4:** none. The highest is DPA at 3.2.\n\n**Ads by CTR**\n\n| | Ad | CTR | CPA |\n|---|---|---|---|\n| Best 1 | DPA, Dynamic catalog | 3.11% | $16.39 |\n| Best 2 | Static, BOGO on all running shoes | 2.82% | $14.94 |\n| Best 3 | UGC, Stride Air unboxing | 2.48% | $21.26 |\n| Worst 1 | Static, Yellow studio shot | 0.68% | $103.89 |\n| Worst 2 | Static, Free shipping | 1.38% | $35.34 |\n| Worst 3 | Video, Summer hero film | 1.50% | $61.63 |\n\n**Findings**\n- The Prospecting ad set is paused but is the account's biggest spender at $14k. Its ads still show as ACTIVE. Confirm that the pause was intentional.\n- Two ads are over target CPA: Summer hero film ($6,040 spent, CPA $62) and Yellow studio shot ($1,766 spent, 17 purchases, CPA $104). Each has spent more than 3x the target CPA, so there is enough evidence to stop them.\n\n**Proposed changes (nothing applied)**\n1. **Pause \"Static | Yellow studio shot\".** Lowest CTR, CPA 2.3x target.\n2. **Don't pause the End of Season ad set yet.** If its CPA is still over $45 a week after the pause, pause it.\n3. **Pause \"Video | Summer hero film\".** A summer creative running in December, CPA $62.\n4. **Shift budget to the efficient ads:** BOGO ($14.94 CPA), UGC marathon review ($20.28), UGC unboxing ($21.26) and Retargeting DPA ($16.39). Raise DPA by 20-30% at most so frequency stays under 4.\n\nTell me which changes you want, and I'll prepare the exact budget per ad set for your approval.",
       "delay": 3800
     }
   ],
   "findings": {
-    "kicker": "WHAT TOFFU MANAGES",
-    "title": "Everything that moves the needle on Meta.",
+    "kicker": "WHAT TOFFU CHECKS",
+    "title": "The questions a media buyer asks every week.",
     "items": [
       {
-        "title": "Budget bleeding on zero-conversion ad sets",
-        "desc": "Toffu finds every ad set that has spent without returning purchases. It shows you the exact amount, how long it has been running, and pauses it on your approval."
+        "title": "Ad sets over target CPA",
+        "desc": "Give Toffu your target. It computes CPA on the conversion you name (purchase, lead) for every campaign, ad set and ad, and names the ones that miss, with spend and purchases next to each."
       },
       {
-        "title": "New ads written and launched",
-        "desc": "Describe what you want to promote and Toffu writes the headlines, primary text, and descriptions. It creates the ad in your account. No back-and-forth with a copywriter."
+        "title": "Losers with enough evidence",
+        "desc": "An ad that does not convert never reaches a conversion count. Toffu judges a loser by spend against your CPA: 3x the target or more with few purchases is enough to stop. Little spend and few purchases is \"too early\"."
       },
       {
-        "title": "Audience fatigue before it kills performance",
-        "desc": "Toffu monitors frequency across every ad set. When an audience saturates, it flags it and rotates creative or expands targeting before CTR drops."
+        "title": "Paused and stale things that still matter",
+        "desc": "In the run above it caught that the biggest ad set is paused while its ads still show ACTIVE, and that a summer video still runs in December. Totals by campaign hide both."
       },
       {
-        "title": "CPA above target",
-        "desc": "When a campaign runs above your CPA target for more than a few days, Toffu surfaces it with a recommendation: restructure, cut budget, or test a new angle."
+        "title": "Frequency and fatigue",
+        "desc": "Frequency by ad set next to CTR and CPA, so you see whether a retargeting audience is saturating before you raise its budget."
       },
       {
-        "title": "Creative performance ranking",
-        "desc": "Toffu ranks every active ad by CTR, CPA, and ROAS. It shows you which three ads are carrying the account and which six are dragging it. Then acts on that."
+        "title": "Creative ranking",
+        "desc": "Every ad ranked by CTR and CPA, with the best and worst three named. Ask for ROAS, CPM or any other metric Meta reports."
       },
       {
-        "title": "Campaign structure problems",
-        "desc": "Overlapping audiences, duplicate ad sets, campaigns competing against each other for the same audience. Toffu finds structural issues that manual review misses."
+        "title": "Budget shifts with the arithmetic",
+        "desc": "Toffu proposes where the money moves and by how much. You see the numbers before any budget changes."
       }
     ]
   },
   "howItWorks": {
     "kicker": "HOW IT WORKS",
-    "title": "Connect. Review. Execute.",
+    "title": "Connect. Ask. Approve.",
     "steps": [
       {
         "title": "Connect your Meta Ads account",
-        "desc": "One click. Toffu reads all campaigns, ad sets, ads, and performance data from the last 30 days. No manual exports. No setup."
+        "desc": "Sign in with Facebook and pick the ad accounts. Toffu reads campaigns, ad sets, ads, creatives, targeting and insights with Meta's breakdowns. No exports."
       },
       {
-        "title": "See exactly what is wrong and what to do",
-        "desc": "Toffu gives you a plain-language breakdown: what is underperforming, why, and what action to take. Not a dashboard. An answer."
+        "title": "Ask the question you would ask an analyst",
+        "desc": "\"Which ad sets miss a $45 CPA?\" \"Rank my ads by CTR.\" \"Where should the budget go?\" Toffu answers with tables and says which date range and conversion it used."
       },
       {
-        "title": "Toffu executes. You approve.",
-        "desc": "Pause a campaign. Launch a new ad. Shift budget. Toffu does the work inside your account. Every change is shown to you before it goes live."
+        "title": "Approve the change",
+        "desc": "Pausing an ad, changing a budget or launching a new ad shows as an approval card with the exact change. By default nothing is written to your account until you approve, and new campaigns, ad sets and ads are created paused."
       }
     ]
   },
   "afterSection": {
     "kicker": "AFTER YOU CONNECT",
-    "title": "What Toffu does on day one.",
-    "subhead": "The first session reads the whole account and lists what to fix, with the spend behind each item.",
+    "title": "What you can hand off.",
+    "subhead": "Start read-only. Let Toffu make changes one approval at a time.",
     "items": [
       {
-        "title": "Full account diagnosis",
-        "desc": "Every campaign, ad set, and ad reviewed against your targets. Wasted spend surfaced. Structural issues flagged."
+        "title": "The weekly account review",
+        "desc": "The review above, run on your own account and your own target. Ask for it every Monday as a scheduled task and get it in Slack."
       },
       {
-        "title": "Ready-to-launch ads",
-        "desc": "Toffu drafts replacement ads for your worst performers. Copy, targeting, and budget included. One approval to launch."
+        "title": "New ads from a brief",
+        "desc": "Describe the offer. Toffu writes the primary text, headline and description, uploads your images and builds the ad. It is created paused, and you approve it before anything goes live."
       },
       {
-        "title": "Ongoing monitoring",
-        "desc": "Toffu keeps watching. When something breaks or an opportunity appears, it messages you directly. No dashboards to check."
+        "title": "Pauses and budget changes",
+        "desc": "Status and budget edits on campaigns, ad sets and ads, each one shown to you before it runs."
       },
       {
-        "title": "You stay in control",
-        "desc": "Nothing moves without your approval. Toffu is an operator, not an autopilot. You decide; Toffu executes."
+        "title": "More than Meta",
+        "desc": "Connect Google Ads, TikTok, LinkedIn and others in the same workspace and compare CPA across platforms in one answer."
       }
     ]
   },
   "faq": [
     {
-      "question": "Does Toffu make changes to my account automatically?",
-      "answer": "No. Every action Toffu proposes requires your explicit approval before it executes. You see exactly what will change and why before anything moves."
+      "question": "Can an AI agent manage my Meta ads?",
+      "answer": "Yes, for the analysis and the changes, with you approving each change. Toffu reads your campaigns, ad sets and ads through Meta's Marketing API, finds what misses your target, and prepares pauses, budget changes or new ads. By default each write waits for your approval. Strategy calls, such as what to promote and what CPA you can afford, stay with you."
+    },
+    {
+      "question": "Does Toffu change my account automatically?",
+      "answer": "Not by default. Every pause, budget change or new ad shows as an approval card with the exact change, and nothing is written until you approve it. New campaigns, ad sets and ads are created paused."
+    },
+    {
+      "question": "Is the demo on this page a real run?",
+      "answer": "Yes. It is Toffu's answer to the prompt shown, run on 2026-12-12 on a sample Meta Ads account with simulated data (a fictional running-shoe brand). We checked every number against the ad-level rows and cut two lines that did not hold: Toffu said the End of Season ad set would have a CPA of about $42 without its worst ad (the rows give $35), and it estimated the freed budget at about $6,000 a month, but most of that spend sits in an ad set that is already paused. Check an agent's arithmetic the same way before you act on it."
     },
     {
       "question": "What Meta Ads data does Toffu read?",
-      "answer": "All of it. Campaigns, ad sets, ads, creatives, audiences, spend, conversions, frequency, and CPM. Toffu reads the same data you see in Ads Manager, plus relationships between objects that the UI buries."
+      "answer": "Campaigns, ad sets, ads, creatives, targeting and insights: spend, impressions, clicks, CTR, CPM, frequency and every conversion action Meta reports, with breakdowns such as age, placement, country and day. It says which conversion and date range each number comes from."
     },
     {
-      "question": "Can Toffu actually create new ads in my account?",
-      "answer": "Yes. Toffu writes the copy, sets targeting, selects budget, and creates the ad directly in your Meta account. You review and approve before it goes live."
+      "question": "Can Toffu create new ads in my Meta account?",
+      "answer": "Yes. It writes the copy, uploads the images or video you give it, and creates the campaign, ad set and ad. They are created paused, and the launch waits for your approval."
     },
     {
-      "question": "I already have an agency managing my Meta Ads. Is this for me?",
-      "answer": "Yes. Toffu gives you a second set of eyes that runs 24/7. Many users run Toffu alongside their agency to verify recommendations and catch issues between reporting cycles."
-    },
-    {
-      "question": "How long does the first analysis take?",
-      "answer": "Under 60 seconds from connection to diagnosis. Toffu reads the last 30 days of data and gives you a prioritized action list immediately."
-    },
-    {
-      "question": "What if I only want analysis, not execution?",
-      "answer": "That works too. You can use Toffu purely for diagnosis and recommendations. Execution is always opt-in, never required."
+      "question": "I already have an agency on my Meta Ads. Is this for me?",
+      "answer": "It can be a second check between their reports: ask for the same review every week and compare its findings with your agency's. Agencies use Toffu the other way round, to run the weekly review across their clients' accounts."
     }
   ],
   "finalCta": {
-    "title": "Your Meta Ads are running right now.",
-    "subhead": "Some of those ad sets are spending with no conversions. Some of your best ads are limited by budget. Toffu finds all of it in 60 seconds. Connect your account and see."
+    "title": "Run this review on your own account.",
+    "subhead": "Connect Meta Ads, give Toffu your target CPA, and get the ad sets and ads that miss it, with the numbers. Nothing changes until you approve it."
   },
   "seo": {
-    "title": "Meta Ads Management with AI | Toffu",
-    "description": "Toffu connects to your Meta Ads account, finds wasted spend, creates new ads and manages campaigns. You approve every change before it goes live.",
+    "title": "AI Meta Ads Manager: CPA Review and Budget Shifts | Toffu",
+    "description": "An AI agent for Meta Ads: finds ad sets and ads over your target CPA, ranks creatives and proposes pauses and budget shifts. See a real run.",
     "keywords": [
+      "ai meta ads manager",
+      "ai agent for meta ads",
+      "meta ads ai",
       "meta ads management",
       "facebook ads optimization",
-      "meta ads AI",
-      "facebook campaign management",
-      "meta ads agency alternative",
-      "improve facebook ads",
-      "facebook ads audit"
+      "ai ads manager"
     ],
-    "ogTitle": "Meta Ads Management with AI | Toffu",
-    "ogDescription": "Connect your Meta Ads. Toffu finds what's broken, writes new ads, and fixes it. You approve every move.",
+    "ogTitle": "AI Meta Ads Manager | Toffu",
+    "ogDescription": "A real run: ad sets over target CPA, best and worst ads, and the changes to make. You approve every change.",
     "ogImage": "/og.png"
   }
 }

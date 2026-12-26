@@ -5,7 +5,7 @@
   "ctaButtonText": "Audit my Meta Ads",
   "hero": {
     "headline": "Your Meta Ads are wasting money.",
-    "headlineMuted": "See exactly where in 60 seconds.",
+    "headlineMuted": "See exactly where.",
     "subhead": "Connect your Meta Ads account. Toffu reads every campaign, ad set, and ad. It shows you the ones burning budget with no conversions and tells you exactly what to do. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
@@ -66,11 +66,11 @@
     "steps": [
       {
         "title": "Connect your Meta Ads account",
-        "desc": "One-click OAuth. Takes 10 seconds. Toffu gets read access to your campaign data. Nothing changes unless you tell it to."
+        "desc": "Sign in with the Facebook account that manages your ads. Toffu reads your campaign data. Nothing changes unless you tell it to."
       },
       {
         "title": "Run the audit",
-        "desc": "Type \"audit my Meta Ads\" and Toffu pulls every campaign, ad set, and ad. It analyzes the last 28 days in about 60 seconds."
+        "desc": "Type \"audit my Meta Ads\" and Toffu pulls every campaign, ad set, and ad. It analyzes the last 28 days."
       },
       {
         "title": "See what's wasting money",
@@ -108,11 +108,11 @@
     },
     {
       "question": "How long does the audit take?",
-      "answer": "About 60 seconds. Toffu connects to the Meta Marketing API, pulls your campaign data, and analyzes it in real time. No CSV exports, no waiting for a report."
+      "answer": "It depends on the size of the account. Plan for minutes, not seconds. Toffu pulls your campaign data from the Meta Marketing API. No CSV exports."
     },
     {
       "question": "Does this work for small accounts?",
-      "answer": "Yes. Whether you spend $500/month or $500,000/month, the audit works the same way. Smaller accounts often have a higher percentage of waste because they get less attention."
+      "answer": "Yes. Whether you spend $500/month or $500,000/month, the audit works the same way."
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
@@ -129,11 +129,11 @@
   ],
   "finalCta": {
     "title": "Your Meta Ads are spending right now.",
-    "subhead": "Some of that spend is going to ad sets nobody is converting on, audiences that have already been hit too many times, and creatives that nobody is clicking. Find out which ones in 60 seconds."
+    "subhead": "Some of that spend is going to ad sets nobody is converting on, audiences that have already been hit too many times, and creatives that nobody is clicking. Find out which ones."
   },
   "seo": {
-    "title": "Meta Ads Waste Audit in 60 Seconds | Toffu",
-    "description": "Connect your Meta Ads account. See exactly which ad sets, campaigns, and creatives are wasting your budget. Then fix them. Takes 60 seconds.",
+    "title": "Meta Ads Waste Audit | Toffu",
+    "description": "Connect your Meta Ads account. See exactly which ad sets, campaigns, and creatives are wasting your budget. Then fix them.",
     "keywords": [
       "meta ads audit",
       "facebook ads audit",
@@ -144,10 +144,10 @@
       "meta ads optimization",
       "instagram ads audit"
     ],
-    "ogTitle": "Your Meta Ads Are Wasting Money. See Where in 60 Seconds",
+    "ogTitle": "Your Meta Ads Are Wasting Money. See Where",
     "ogDescription": "Connect your account. See which ad sets, campaigns, and creatives are burning budget with zero purchases.",
     "ogImage": "/og.png",
-    "twitterTitle": "Your Meta Ads Are Wasting Money. See Where in 60 Seconds",
+    "twitterTitle": "Your Meta Ads Are Wasting Money. See Where",
     "twitterDescription": "Connect your account. See which ad sets, campaigns, and creatives are burning budget with zero purchases."
   }
 }

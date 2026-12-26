@@ -5,7 +5,7 @@
   "ctaButtonText": "Audit my LinkedIn Ads",
   "hero": {
     "headline": "Your LinkedIn Ads are burning budget.",
-    "headlineMuted": "See exactly where in 60 seconds.",
+    "headlineMuted": "See exactly where.",
     "subhead": "Connect your LinkedIn Ads account. Toffu reads every campaign group, campaign, and ad. It shows you the ones spending with no leads and tells you exactly what to do. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
@@ -66,11 +66,11 @@
     "steps": [
       {
         "title": "Connect your LinkedIn Ads account",
-        "desc": "One-click OAuth. Takes 10 seconds. Toffu gets read access to your campaign data. Nothing changes unless you tell it to."
+        "desc": "Sign in with the LinkedIn account that manages your ads. Toffu reads your campaign data. Nothing changes unless you tell it to."
       },
       {
         "title": "Run the audit",
-        "desc": "Type \"audit my LinkedIn Ads\" and Toffu pulls every campaign group, campaign, and ad. It analyzes the last 28 days in about 60 seconds."
+        "desc": "Type \"audit my LinkedIn Ads\" and Toffu pulls every campaign group, campaign, and ad. It analyzes the last 28 days."
       },
       {
         "title": "See what's wasting money",
@@ -108,11 +108,11 @@
     },
     {
       "question": "How long does the audit take?",
-      "answer": "About 60 seconds. Toffu connects to the LinkedIn Ads API, pulls your campaign data, and analyzes it in real time. No CSV exports, no waiting for a report."
+      "answer": "It depends on the size of the account. Plan for minutes, not seconds. Toffu pulls your campaign data from the LinkedIn Ads API. No CSV exports."
     },
     {
       "question": "Does this work for small accounts?",
-      "answer": "Yes. LinkedIn Ads are expensive by default, which means even small accounts have meaningful waste to find. The audit works the same whether you spend $2,000/month or $200,000/month."
+      "answer": "Yes. The audit works the same whether you spend $2,000/month or $200,000/month."
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
@@ -129,11 +129,11 @@
   ],
   "finalCta": {
     "title": "Your LinkedIn Ads are spending right now.",
-    "subhead": "Some of that spend is going to campaigns with no leads, audiences too narrow to convert, and creatives nobody is clicking. Find out which ones in 60 seconds."
+    "subhead": "Some of that spend is going to campaigns with no leads, audiences too narrow to convert, and creatives nobody is clicking. Find out which ones."
   },
   "seo": {
-    "title": "LinkedIn Ads Waste Audit in 60 Seconds | Toffu",
-    "description": "Connect your LinkedIn Ads account. See exactly which campaigns, ad sets, and creatives are wasting your budget. Then fix them. Takes 60 seconds.",
+    "title": "LinkedIn Ads Waste Audit | Toffu",
+    "description": "Connect your LinkedIn Ads account. See exactly which campaigns, ad sets, and creatives are wasting your budget. Then fix them.",
     "keywords": [
       "linkedin ads audit",
       "linkedin ads wasting money",
@@ -144,10 +144,10 @@
       "linkedin campaign audit",
       "linkedin b2b ads audit"
     ],
-    "ogTitle": "Your LinkedIn Ads Are Burning Budget. See Where in 60 Seconds",
+    "ogTitle": "Your LinkedIn Ads Are Burning Budget. See Where",
     "ogDescription": "Connect your account. See which campaigns and creatives are spending with zero leads.",
     "ogImage": "/og.png",
-    "twitterTitle": "Your LinkedIn Ads Are Burning Budget. See Where in 60 Seconds",
+    "twitterTitle": "Your LinkedIn Ads Are Burning Budget. See Where",
     "twitterDescription": "Connect your account. See which campaigns and creatives are spending with zero leads."
   }
 }

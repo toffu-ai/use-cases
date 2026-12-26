@@ -5,7 +5,7 @@
   "ctaButtonText": "Create your first ad",
   "hero": {
     "headline": "Create Meta ad creatives from WhatsApp.",
-    "headlineMuted": "Describe your ad. Get a visual. Upload to Meta in 60 seconds.",
+    "headlineMuted": "Describe your ad. Get a visual. Upload it to Meta.",
     "subhead": "Tell Toffu what you want to promote. It generates the image, headline, and copy. Then uploads the creative directly to your Meta Ads account. You stay in WhatsApp the entire time."
   },
   "demo": [
@@ -98,7 +98,7 @@
       },
       {
         "title": "New creative on demand",
-        "desc": "When a creative stops performing, brief a replacement in WhatsApp. New creative uploaded in under a minute."
+        "desc": "When a creative stops performing, brief a replacement in WhatsApp. Toffu uploads the new creative when you approve it."
       }
     ]
   },
@@ -134,10 +134,10 @@
   },
   "seo": {
     "title": "Create Meta Ad Creatives from WhatsApp | Toffu AI",
-    "description": "Generate Meta ad creatives from WhatsApp. Describe your ad, get a visual and copy, upload to Meta Ads in 60 seconds. No Canva. No Ads Manager.",
+    "description": "Generate Meta ad creatives from WhatsApp. Describe your ad, get a visual and copy, upload to Meta Ads. No Canva. No Ads Manager.",
     "keywords": ["create meta ad creative whatsapp", "ai ad creative generator", "meta ads creative from chat", "whatsapp to meta ads", "ai facebook ad creative", "generate ad creative automatically"],
     "ogTitle": "Create Meta Ad Creatives from WhatsApp",
-    "ogDescription": "Describe your ad. Get a visual. Upload to Meta in 60 seconds.",
+    "ogDescription": "Describe your ad. Get a visual. Upload it to Meta.",
     "ogImage": "/og.png"
   }
 }

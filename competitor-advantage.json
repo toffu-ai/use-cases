@@ -1,1 +1,143 @@
-{"slug":"competitor-advantage","signupUrl":"/account/sign-up?utm_campaign=competitor-advantage","prefillPrompt":"Show me what my competitors are doing in paid ads","ctaButtonText":"See my competitor gap","hero":{"headline":"Your competitors are running 100 campaigns.","headlineMuted":"You are still building reports manually.","subhead":"Toffu connects to your ad accounts and your competitors' public data. It shows you exactly where they are ahead and executes the campaigns to close the gap."},"demo":[{"role":"user","content":"What are my competitors doing that I'm not?","delay":0},{"role":"tool","content":"Scanning Meta Ad Library, Google Ads Transparency, and your active campaigns...","delay":800},{"role":"tool","content":"Comparing 3 competitors across 14 ad angles, keywords, and landing pages...","delay":2200},{"role":"assistant","content":"**Competitor Gap Report**\nYou: 4 active campaigns | Competitor A: 31 campaigns | Competitor B: 18 campaigns\n\n---\n\n**Gaps found (things they are running, you are not):**\n\n1. **Competitor A** is running 6 ads on the angle 'Replace your agency with AI' targeting Marketing Directors. You have no campaigns on this angle. Estimated monthly spend: $8,000-$14,000.\n\n2. **Both competitors** are bidding on your branded keywords on Google. You are not running branded defense. Estimated lost clicks per month: 1,200.\n\n3. **Competitor B** launched a free trial campaign 11 days ago. It is their highest-spend ad set. You have no free trial offer live.\n\n---\n\n**What I can build now:**\n- A 'Replace your agency' campaign matching their angle\n- A branded keyword defense campaign ($800/mo budget)\n- A free trial ad set with 3 creative variants\n\nSay 'build them' and I'll have all three live in 10 minutes.","delay":3800}],"findings":{"kicker":"What Toffu finds","title":"The gap between you and your competitors is measurable.","items":[{"title":"Ad angles you are missing","desc":"Toffu reads every live competitor ad in the Meta Ad Library and Google Transparency Center. It tells you which angles they are running that you are not, and how long they have been running them."},{"title":"Keywords they own that you do not","desc":"Competitor bidding on your brand, your category, your product names. Toffu surfaces every gap in your keyword coverage and estimates the click volume you are losing."},{"title":"Budget and scale comparison","desc":"How many campaigns are they running? How fast are they scaling? Toffu estimates competitor spend ranges so you know who is outpacing you and by how much."},{"title":"Landing pages and offers","desc":"Free trial, demo, discount, ROI calculator. Toffu checks what offers your competitors are pushing and whether you have a comparable answer in market."},{"title":"Creative velocity","desc":"How often are they launching new ads? High creative velocity usually means a strong performance signal. Toffu tracks how many new ads each competitor launched in the last 30 days."},{"title":"Campaigns built to close the gap","desc":"Toffu does not just report. It proposes the campaigns to close each gap and builds them when you say go."}]},"howItWorks":{"kicker":"How it works","title":"Connect, compare, execute.","steps":[{"title":"Connect your ad accounts","desc":"Google Ads, Meta Ads, and your competitors' domains. OAuth in 60 seconds. Toffu reads your live campaigns and scans public competitor ad data automatically."},{"title":"Ask what you want to know","desc":"'What are my competitors running that I am not?' or 'Who is bidding on my brand?' Toffu reads across all sources and builds a gap report in seconds."},{"title":"Build and launch","desc":"Toffu proposes the campaigns. You approve. It sets up the creatives, targeting, budgets, and keywords and launches."}]},"afterSection":{"kicker":"After the gap report","title":"Close the gap in the same session.","subhead":"Most teams spend a week turning a competitor report into a campaign brief. Toffu does it in minutes.","items":[{"title":"New campaigns built to match their angles","desc":"Toffu writes the headlines, descriptions, and targeting. You review. It launches."},{"title":"Branded defense live in 10 minutes","desc":"Stop losing clicks to competitors bidding on your name. Toffu sets up the campaign and bids immediately."},{"title":"Weekly gap monitoring","desc":"Toffu checks competitor activity every week and alerts you when they launch something new you should respond to."}]},"faq":[{"question":"Where does Toffu get competitor ad data?","answer":"Meta Ad Library and Google Ads Transparency Center are public. Toffu reads both and correlates with your own campaign data to find the gaps."},{"question":"Do I need to know my competitors upfront?","answer":"No. Toffu can suggest competitors based on your industry, keywords, and audience, or you can name them directly."},{"question":"Can Toffu build the campaigns it identifies?","answer":"Yes. Once it identifies a gap, it proposes a full campaign with targeting, budget, and creative. You approve and it launches."},{"question":"How often does it update competitor data?","answer":"On demand and on a schedule you set. Most teams run a weekly competitor scan to catch new campaigns early."}],"finalCta":{"title":"Your competitors are not waiting.","subhead":"Every week you spend building reports manually is a week they are running campaigns you have not seen yet."},"seo":{"title":"See Your Competitor Ad Gap Instantly | Toffu AI","description":"Your competitors run campaigns you never see. Toffu scans Meta Ad Library and Google Transparency, shows you exactly what they run, and closes the gap.","keywords":["competitor ad analysis","competitor gap report","Meta ad library","marketing AI","competitor intelligence"],"ogTitle":"Your Competitors Found Toffu. Have You?","ogDescription":"See every ad angle, keyword, and campaign your competitors are running that you are not.","ogImage":"/og.png"}}
+{
+  "slug": "competitor-advantage",
+  "signupUrl": "/account/sign-up?utm_campaign=competitor-advantage",
+  "prefillPrompt": "Compare my live Meta ads with two competitors I name, from the public Ad Library. List the angles they run and I don't, with the number of ads for each. Do not change anything.",
+  "ctaButtonText": "Find my competitor ad gap",
+  "hero": {
+    "headline": "Find the ads your competitors run and you don't.",
+    "headlineMuted": "Counted from the public ad libraries, one angle at a time.",
+    "subhead": "Name two or three competitors. Toffu reads their live ads in the Meta Ad Library, groups them by offer and hook, and lists the angles that are missing from yours. Below is a real run on three US meal kit brands."
+  },
+  "demo": [
+    {
+      "role": "user",
+      "content": "Compare the live Meta ads of three US meal kit brands from the public Meta Ad Library: Blue Apron, HelloFresh and Home Chef. Use each brand's own Facebook page, country US. For each brand say how many ads you actually read and whether the result was cut off. Then list up to three angles that HelloFresh or Home Chef run and Blue Apron does not in the ads you read, each with the number of ads that carry it and one short quoted line from a real ad. Do not estimate spend. End with what this comparison cannot tell me.",
+      "delay": 0
+    },
+    {
+      "role": "tool",
+      "content": "Reading three brand pages in the Meta Ad Library (US)...",
+      "delay": 800
+    },
+    {
+      "role": "tool",
+      "content": "Counting offers and hooks in 653 ads...",
+      "delay": 2200
+    },
+    {
+      "role": "assistant",
+      "content": "**Ads read (US, each brand's own page, all active)**\n\n| Brand | Ads read | Cut off? |\n|---|---|---|\n| Blue Apron | 53 | No |\n| HelloFresh | 300 | Yes, at 300 |\n| Home Chef | 300 | Yes, at 300 |\n\n**Angles that none of the 53 Blue Apron ads carry** (split by offer)\n\n| Brand | Angle | Ads | A line from an ad |\n|---|---|---|---|\n| HelloFresh | 10 free meals | 247 of 300 | \"get 10 FREE meals + FREE breakfast for life!\" |\n| HelloFresh | Free breakfast for life | 185 of 300 | the same line |\n| Home Chef | $4.99 a serving | 184 of 300 | \"Only $4.99/serving\" |\n| Home Chef | Free dessert for life | 78 of 300 | \"Free Dessert item for LIFE\" |\n| Home Chef | Free HexClad pan | 61 of 300 | \"get a free 12\\\" HexClad pan\" |\n\nBlue Apron's own pattern is a discount on the first 3 orders, plus speed (\"5 minutes or less\").\n\n**What this cannot tell you**\n- **Missing ads:** HelloFresh and Home Chef were cut off at 300, so their counts are a floor.\n- **Spend and reach:** the library does not show them for these ads, so I can't say which angle gets the budget.\n- **Duplicates:** the counts include near-identical ads and creator ads run with the brand.\n- **Video and image text:** I read the ad copy, not the words inside a video or an image.\n- **Results:** a live ad is not proof that the ad works.",
+      "delay": 3800
+    }
+  ],
+  "findings": {
+    "kicker": "What Toffu compares",
+    "title": "What you can see in a competitor's ads, and what you can't.",
+    "items": [
+      {
+        "title": "Offers and hooks you don't run",
+        "desc": "Toffu groups the ads by what they promise: a discount, a free gift, a price, a speed claim. Then it counts how many ads carry each one and checks yours for the same."
+      },
+      {
+        "title": "How hard they push one offer",
+        "desc": "In the run above, 247 of the 300 HelloFresh ads that Toffu read carry one offer. That is a strong sign that they push it. The list was cut off, so the share across all their ads is unknown."
+      },
+      {
+        "title": "When each ad started",
+        "desc": "The library shows a start date. An ad that has run for months is worth a closer look, and a group of new ones shows what they are testing now."
+      },
+      {
+        "title": "Where the ad sends people",
+        "desc": "Toffu can open the landing pages behind the ads and compare the offer, the price and the form with yours."
+      },
+      {
+        "title": "Google ads too",
+        "desc": "Give Toffu a competitor's domain and it reads their ads in Google's Ads Transparency Center. Google shows the ads, not the keywords behind them."
+      },
+      {
+        "title": "Not spend, not results",
+        "desc": "Neither library shows what a commercial ad in the US costs or what it earns. Treat any tool that gives you an exact figure as a guess."
+      }
+    ]
+  },
+  "howItWorks": {
+    "kicker": "How it works",
+    "title": "Name them. Count. Choose what to test.",
+    "steps": [
+      {
+        "title": "Name your competitors",
+        "desc": "Two or three brands, with their Facebook pages or websites. For the comparison with your own ads, connect your ad account or name your own page too."
+      },
+      {
+        "title": "Ask for the gap",
+        "desc": "\"Which angles do they run that I don't? Give the number of ads for each and quote one line.\" Ask how many ads it read, so you know if the list was cut off."
+      },
+      {
+        "title": "Pick one angle to test",
+        "desc": "Toffu can write the ad and build the campaign in your connected account. By default it asks you to approve the change first. Ask for the campaign to be created paused, so nothing spends before you check it."
+      }
+    ]
+  },
+  "afterSection": {
+    "kicker": "After the first run",
+    "title": "Make it a habit, not a project.",
+    "subhead": "The first comparison shows the gap. The next ones show what changed.",
+    "items": [
+      {
+        "title": "A weekly check",
+        "desc": "Schedule the same comparison every Monday and get it by email or in Slack. Ask for new ads and dropped offers only."
+      },
+      {
+        "title": "A test that is yours",
+        "desc": "Don't copy the line. If two competitors both give something free for life, test what your version of a lasting benefit would be."
+      },
+      {
+        "title": "Notes for the client meeting",
+        "desc": "Counts and real quotes from a public source are easy to check, so they hold up when a client asks where the number came from."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I find out what ads my competitors are running?",
+      "answer": "Search their page name in the Meta Ad Library and their domain in Google's Ads Transparency Center. Both are free and public. That works well for one brand. To compare three brands and count offers across hundreds of ads, use a tool that reads the libraries for you, such as Toffu."
+    },
+    {
+      "question": "Can I see how much a competitor spends on ads?",
+      "answer": "Not for ordinary commercial ads in the US. Meta shows spend ranges only for ads about social issues, elections or politics. Count the ads behind each offer instead: it hints at what they push, without a guessed budget."
+    },
+    {
+      "question": "Can Toffu tell me who bids on my brand name?",
+      "answer": "Not from the ad libraries, because they do not show keywords. Look at the Auction insights report for your brand campaign in Google Ads: it lists the domains that appeared in the same auctions. It needs enough activity to show data."
+    },
+    {
+      "question": "Is the demo on this page a real run?",
+      "answer": "Yes. It ran on 29 December 2026 on the public Meta Ad Library, for ads shown in the last 30 days. We shortened the prompt and the answer, put the angles in one table, replaced one quote with another line from a live ad, and left out one smaller offer. We then counted the ads again from the library data. One number was wrong: Toffu said 46 Home Chef ads carry the free dessert offer, and the data has 78. The table shows 78. None of the three brands was involved."
+    },
+    {
+      "question": "How many ads can Toffu read for one brand?",
+      "answer": "In this run it stopped at 300 for each brand page. For a brand with more live ads, the counts are a floor. Ask Toffu to say when a list was cut off, as in the prompt above."
+    },
+    {
+      "question": "Does Toffu launch the campaigns by itself?",
+      "answer": "Not by default. In the chat, it shows each change as an approval card. Ask for new campaigns to be created paused. A scheduled task does not stop to ask, so keep a scheduled comparison read-only."
+    }
+  ],
+  "finalCta": {
+    "title": "See which angles you are missing.",
+    "subhead": "Name two competitors and get a counted list from the public ad libraries."
+  },
+  "seo": {
+    "title": "Competitor Ads: Find the Angles You Don't Run | Toffu",
+    "description": "A real comparison of 653 live Meta ads from three brands: which offers two competitors run and the third doesn't, with counts, quotes and the limits of the data.",
+    "keywords": [
+      "competitor ads",
+      "competitor ad analysis",
+      "competitor ad gap",
+      "meta ad library competitor"
+    ],
+    "ogTitle": "Find the Ads Your Competitors Run and You Don't",
+    "ogDescription": "653 live Meta ads from three brands, counted by offer.",
+    "ogImage": "/og.png"
+  }
+}

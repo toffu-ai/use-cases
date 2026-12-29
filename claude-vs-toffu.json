@@ -5,7 +5,7 @@
   "ctaButtonText": "Connect my ad accounts",
   "hero": {
     "headline": "Claude is smart. Toffu is built for your campaigns.",
-    "headlineMuted": "Connected in 5 minutes, no setup.",
+    "headlineMuted": "Sign in to your accounts and ask.",
     "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval."
   },
   "demo": [
@@ -66,7 +66,7 @@
     "steps": [
       {
         "title": "Connect your accounts",
-        "desc": "Link Google Ads, Meta Ads, GA4, and more in under 5 minutes. No manual exports, no copy-paste. Toffu reads your live data directly."
+        "desc": "Link Google Ads, Meta Ads, GA4, and more. No manual exports, no copy-paste. Toffu reads your live data directly."
       },
       {
         "title": "Ask what to fix",
@@ -80,11 +80,11 @@
   },
   "afterSection": {
     "kicker": "After you connect",
-    "title": "Your first audit takes 60 seconds.",
-    "subhead": "Most users find wasted spend on day one.",
+    "title": "Start with an audit.",
+    "subhead": "See which campaigns spend without results.",
     "items": [
       {
-        "title": "Instant campaign audit",
+        "title": "Full campaign audit",
         "desc": "Toffu reads every campaign, ad set, and keyword and surfaces the ones spending without results."
       },
       {
@@ -116,7 +116,7 @@
     },
     {
       "question": "How long does setup take?",
-      "answer": "Under 5 minutes. Connect your accounts via OAuth, no API keys or manual configuration needed."
+      "answer": "You sign in to each ad platform. No API keys or manual configuration for Google Ads, Meta or GA4."
     },
     {
       "question": "Is this just for Google Ads?",
@@ -125,7 +125,7 @@
   ],
   "finalCta": {
     "title": "Your campaigns are running right now.",
-    "subhead": "Toffu can read them in 60 seconds and tell you exactly what to fix, with nothing to set up."
+    "subhead": "Toffu can read them and tell you what to fix."
   },
   "seo": {
     "title": "Claude vs Toffu for Ad Management | Toffu AI",

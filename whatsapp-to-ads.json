@@ -5,7 +5,7 @@
   "ctaButtonText": "Launch your first campaign",
   "hero": {
     "headline": "Launch campaigns from WhatsApp.",
-    "headlineMuted": "Write a message. Get a creative. Go live in 60 seconds.",
+    "headlineMuted": "Write a message. Get a creative. Approve it and go live.",
     "subhead": "Tell Toffu what you want to advertise. It builds the creative or campaign, and pushes it live to Meta or Google Ads. No dashboards. No back and forth. Just chat."
   },
   "demo": [
@@ -78,7 +78,7 @@
       },
       {
         "title": "Google Search campaigns",
-        "desc": "Describe your goal and budget. Toffu builds the full campaign: keywords, match types, ad copy, bidding strategy. Ready to launch in under a minute."
+        "desc": "Describe your goal and budget. Toffu builds the full campaign: keywords, match types, ad copy, bidding strategy. Ready for your review."
       },
       {
         "title": "Campaign targeting",
@@ -149,10 +149,10 @@
   },
   "seo": {
     "title": "Launch Google and Meta Campaigns from WhatsApp | Toffu AI",
-    "description": "Create ad creatives and launch Google or Meta campaigns directly from WhatsApp. No dashboards. Write a message, get a campaign, go live in 60 seconds.",
+    "description": "Create ad creatives and launch Google or Meta campaigns directly from WhatsApp. No dashboards. Write a message, get a campaign, approve it and go live.",
     "keywords": ["launch campaigns from whatsapp", "create meta ads from chat", "google ads from whatsapp", "ai ad campaign creator", "whatsapp to meta ads", "whatsapp to google ads"],
     "ogTitle": "Launch Campaigns from WhatsApp",
-    "ogDescription": "Write a message. Get a creative. Go live on Meta or Google Ads in 60 seconds.",
+    "ogDescription": "Write a message. Get a creative. Approve it and go live on Meta or Google Ads.",
     "ogImage": "/og.png"
   }
 }

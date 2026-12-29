@@ -5,7 +5,7 @@
   "ctaButtonText": "Audit my Google Ads",
   "hero": {
     "headline": "Your Google Ads are wasting money.",
-    "headlineMuted": "See exactly where in 60 seconds.",
+    "headlineMuted": "See exactly where.",
     "subhead": "Connect your Google Ads account. Toffu reads every campaign, ad group, and keyword. It finds the spend with no conversions, the bids going nowhere, and the search terms you never wanted, then tells you exactly what to fix. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
@@ -43,7 +43,7 @@
         "desc": "Broad and phrase match keywords matching searches your business has nothing to do with. You'll see the exact search terms, what they cost, and the negatives to add to stop them."
       },
       {
-        "title": "Low Quality Score keywords costing you double",
+        "title": "Low Quality Score keywords raising your costs",
         "desc": "Keywords with Quality Scores of 3 or below mean Google is charging you a premium on every click. You'll see which keywords are penalized and what's dragging the score down."
       },
       {
@@ -66,11 +66,11 @@
     "steps": [
       {
         "title": "Connect your Google Ads account",
-        "desc": "One-click OAuth. Takes 10 seconds. Toffu gets read access to your campaign and search term data. Nothing changes unless you tell it to."
+        "desc": "Sign in with Google, which asks for a passkey. Toffu reads your campaign and search term data. Nothing changes unless you tell it to."
       },
       {
         "title": "Run the audit",
-        "desc": "Type \"audit my Google Ads for waste\" and Toffu pulls every campaign, ad group, keyword, and search term from the last 30 days. Analysis takes about 60 seconds."
+        "desc": "Type \"audit my Google Ads for waste\" and Toffu pulls your campaigns, ad groups, keywords, and the search terms Google reports for the last 30 days."
       },
       {
         "title": "See what's wasting money",
@@ -108,11 +108,11 @@
     },
     {
       "question": "How long does the audit take?",
-      "answer": "About 60 seconds. Toffu connects to the Google Ads API, pulls your campaign and search term data, and analyzes it in real time. No CSV exports, no waiting for a report."
+      "answer": "Allow up to 15 minutes. Three timed audits on our test workspace in December 2026 took 9 to 10 minutes. Toffu pulls your campaign and search term data from the Google Ads API. No CSV exports."
     },
     {
       "question": "Does this work for small accounts?",
-      "answer": "Yes. Whether you spend $1,000/month or $1,000,000/month, the audit works the same way. Smaller accounts often have proportionally more waste because search term reports get less attention."
+      "answer": "Yes. Whether you spend $1,000/month or $1,000,000/month, the audit works the same way."
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
@@ -129,11 +129,11 @@
   ],
   "finalCta": {
     "title": "Your Google Ads are spending right now.",
-    "subhead": "Some of that spend is going to keywords with no conversions, search terms you never intended to match, and ad groups Google is charging a premium to run. Find out which ones in 60 seconds."
+    "subhead": "Some of that spend is going to keywords with no conversions, search terms you never intended to match, and ad groups Google is charging a premium to run. Find out which ones."
   },
   "seo": {
-    "title": "Google Ads Waste Audit in 60 Seconds | Toffu",
-    "description": "Connect your Google Ads account. See exactly which campaigns, keywords, and search terms are wasting your budget. Then fix them. Takes 60 seconds.",
+    "title": "Google Ads Waste Audit | Toffu",
+    "description": "Connect your Google Ads account. See exactly which campaigns, keywords, and search terms are wasting your budget. Then fix them.",
     "keywords": [
       "google ads audit",
       "google ads waste audit",
@@ -146,10 +146,10 @@
       "negative keywords tool",
       "google ads quality score"
     ],
-    "ogTitle": "Your Google Ads Are Wasting Money. See Where in 60 Seconds",
+    "ogTitle": "Your Google Ads Are Wasting Money. See Where",
     "ogDescription": "Connect your account. See which campaigns, keywords, and search terms are burning budget with zero conversions.",
     "ogImage": "/og.png",
-    "twitterTitle": "Your Google Ads Are Wasting Money. See Where in 60 Seconds",
+    "twitterTitle": "Your Google Ads Are Wasting Money. See Where",
     "twitterDescription": "Connect your account. See which campaigns, keywords, and search terms are burning budget with zero conversions."
   }
 }

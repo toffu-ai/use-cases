@@ -5,7 +5,7 @@
   "ctaButtonText": "Audit my TikTok Ads",
   "hero": {
     "headline": "Your TikTok Ads are burning budget.",
-    "headlineMuted": "See exactly where in 60 seconds.",
+    "headlineMuted": "See exactly where.",
     "subhead": "Connect your TikTok Ads account. Toffu reads every campaign, ad group, and ad. It shows you the ones spending with no conversions and the creatives losing CTR. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
@@ -62,7 +62,7 @@
   },
   "howItWorks": {
     "kicker": "How it works",
-    "title": "From connect to findings in under 60 seconds",
+    "title": "From connection to a list of fixes",
     "steps": [
       {
         "title": "Connect your TikTok Ads account",
@@ -74,7 +74,7 @@
       },
       {
         "title": "Get a prioritized list of fixes",
-        "desc": "You get a clear breakdown of what to pause, what to restructure, and what to test next, ranked by revenue impact. Ask follow-up questions in plain language and Toffu answers instantly."
+        "desc": "You get a clear breakdown of what to pause, what to restructure, and what to test next, ranked by revenue impact. Ask follow-up questions in plain language and Toffu answers."
       }
     ]
   },
@@ -84,7 +84,7 @@
     "subhead": "The audit is the starting point. Toffu stays connected so you can act on findings and monitor performance without switching tools.",
     "items": [
       {
-        "title": "Pause wasted spend in seconds",
+        "title": "Pause wasted spend",
         "desc": "Tell Toffu which ad groups to pause and it handles it directly. No manual navigation through the TikTok Ads Manager."
       },
       {
@@ -104,7 +104,7 @@
     },
     {
       "question": "How long does the audit take?",
-      "answer": "Under 60 seconds for most accounts. Larger accounts with hundreds of ad groups may take 2-3 minutes."
+      "answer": "It depends on the size of the account. Plan for minutes, not seconds."
     },
     {
       "question": "Can Toffu audit TikTok Shop campaigns too?",
@@ -121,16 +121,16 @@
   ],
   "finalCta": {
     "title": "Your TikTok budget is leaking right now.",
-    "subhead": "Zero-conversion ad groups are spending. Fatigued creatives are running. The audience overlap is inflating your CPM. Connect your account and see the full picture in 60 seconds."
+    "subhead": "Zero-conversion ad groups are spending. Fatigued creatives are running. The audience overlap is inflating your CPM. Connect your account and see the full picture."
   },
   "seo": {
-    "title": "TikTok Ads Audit | Find Wasted Spend in 60 Seconds | Toffu",
-    "description": "Audit TikTok Ads instantly. Toffu finds zero-conversion ad groups, fatigued creatives, audience overlap and pixel gaps, then says what to fix.",
+    "title": "TikTok Ads Audit | Find Wasted Spend | Toffu",
+    "description": "Audit your TikTok Ads. Toffu finds zero-conversion ad groups, fatigued creatives, audience overlap and pixel gaps, then says what to fix.",
     "keywords": ["tiktok ads audit", "tiktok ads optimization", "tiktok ads wasted spend", "tiktok ads creative fatigue", "tiktok pixel audit"],
     "ogTitle": "TikTok Ads Audit | Toffu",
-    "ogDescription": "Find wasted spend, fatigued creatives, and audience overlap in your TikTok Ads account. Toffu audits your full account in under 60 seconds.",
+    "ogDescription": "Find wasted spend, fatigued creatives, and audience overlap in your TikTok Ads account. Toffu audits your full account.",
     "ogImage": "/og.png",
     "twitterTitle": "TikTok Ads Audit | Toffu",
-    "twitterDescription": "Connect your TikTok Ads account and Toffu instantly flags wasted spend, creative fatigue, and tracking gaps."
+    "twitterDescription": "Connect your TikTok Ads account and Toffu flags wasted spend, creative fatigue, and tracking gaps."
   }
 }

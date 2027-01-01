@@ -81,7 +81,7 @@
   "afterSection": {
     "kicker": "After the audit",
     "title": "You don't just get a report. You get fixes.",
-    "subhead": "Toffu doesn't stop at telling you what's wrong. It offers to make the changes for you. Say \"do it\" and it executes.",
+    "subhead": "Toffu doesn't stop at telling you what's wrong. It offers to make the changes for you. Say \"do it\", approve the card, and it makes the change.",
     "items": [
       {
         "title": "Add negative keywords",

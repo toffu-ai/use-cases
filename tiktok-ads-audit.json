@@ -85,7 +85,7 @@
     "items": [
       {
         "title": "Pause wasted spend",
-        "desc": "Tell Toffu which ad groups to pause and it handles it directly. No manual navigation through the TikTok Ads Manager."
+        "desc": "Tell Toffu which ad groups to pause and approve the change. No manual navigation through the TikTok Ads Manager."
       },
       {
         "title": "Get creative refresh briefs",
@@ -93,14 +93,14 @@
       },
       {
         "title": "Set up spend anomaly alerts",
-        "desc": "Toffu monitors your account daily and pings you if spend spikes, a campaign stops delivering, or CPA drifts above your target."
+        "desc": "Set up a daily check, and Toffu tells you if spend spikes, a campaign stops delivering, or CPA drifts above your target."
       }
     ]
   },
   "faq": [
     {
       "question": "Does Toffu need full access to my TikTok Ads account?",
-      "answer": "Toffu uses read-only access by default for the audit. Write permissions are only used when you explicitly ask Toffu to make a change, like pausing an ad group."
+      "answer": "The audit only reads your account. Toffu makes a change, like pausing an ad group, when you ask for it, and by default it waits for your approval first. A scheduled task does not stop to ask, so tell it to report, not to change."
     },
     {
       "question": "How long does the audit take?",

@@ -48,7 +48,7 @@
       },
       {
         "title": "No checks between chats",
-        "desc": "Claude works when you open a chat. Toffu runs daily or weekly checks on its own and tells you when something breaks."
+        "desc": "Claude works when you open a chat. Toffu runs the daily or weekly checks you schedule and tells you when something breaks."
       },
       {
         "title": "One workspace per client",

@@ -6,7 +6,7 @@
   "hero": {
     "headline": "Create Meta ad creatives from WhatsApp.",
     "headlineMuted": "Describe your ad. Get a visual. Upload it to Meta.",
-    "subhead": "Tell Toffu what you want to promote. It generates the image, headline, and copy. Then uploads the creative directly to your Meta Ads account. You stay in WhatsApp the entire time."
+    "subhead": "Tell Toffu what you want to promote. It generates the image, headline, and copy. Then it asks for your approval and uploads the creative to your Meta Ads account. The chat below is an illustration with an invented product."
   },
   "demo": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "role": "assistant",
-      "content": "**Meta Ad Creative Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now\n\nCreative uploaded to your Meta Ads account. Paused for your review.\n\nSay \"go live\" and I'll activate it.",
+      "content": "**Meta Ad Creative Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now\n\nThe ad is in your Meta Ads account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
       "imageUrl": "https://i.toffu.ai/m7k3lkbx.png",
       "delay": 3800
     }
@@ -49,7 +49,7 @@
       },
       {
         "title": "Uploaded to Meta",
-        "desc": "Approve it and Toffu uploads the creative directly to your Meta Ads account. Ready to attach to any campaign."
+        "desc": "Toffu sends the change with two buttons, Approve and Cancel. Tap Approve, and it uploads the creative to your Meta Ads account."
       }
     ]
   },
@@ -59,7 +59,7 @@
     "items": [
       {
         "title": "AI-generated visuals",
-        "desc": "Toffu generates the ad image based on your brief. Warm brand colors, clear message, built for Meta placements."
+        "desc": "Toffu generates the ad image based on your brief. Name your colors, style and message, or send a photo to start from."
       },
       {
         "title": "Headlines and primary text",
@@ -67,7 +67,7 @@
       },
       {
         "title": "Feed and story formats",
-        "desc": "Get the creative in the right format for feed, story, and reels. Each placement gets the right dimensions."
+        "desc": "Ask for the sizes you need: 1:1 or 4:5 for feed, 9:16 for stories and reels."
       },
       {
         "title": "Uploaded directly to Meta",
@@ -75,7 +75,7 @@
       },
       {
         "title": "Review before it goes live",
-        "desc": "The creative is uploaded paused. You review it, request changes, or approve — all in the same WhatsApp conversation."
+        "desc": "Ask for the ad to be created paused. Check it, request changes, then approve the launch in the same WhatsApp chat."
       },
       {
         "title": "Iterate in chat",
@@ -85,12 +85,12 @@
   },
   "afterSection": {
     "kicker": "AFTER YOU LAUNCH",
-    "title": "Toffu watches performance so you don't have to.",
-    "subhead": "Once your creative is live, Toffu monitors how it's performing and flags issues before they become expensive.",
+    "title": "Ask for the results in the same chat.",
+    "subhead": "Ask when you want an answer, or schedule a check. WhatsApp lets Toffu write freely only within 24 hours of your last message. After that, a scheduled report can come by Slack or email.",
     "items": [
       {
-        "title": "Creative fatigue alerts",
-        "desc": "When frequency climbs and CTR drops, Toffu tells you which creative is tired and what to replace it with."
+        "title": "Creative fatigue checks",
+        "desc": "Schedule a check on frequency and CTR. Toffu names the creative that is tired and suggests a replacement."
       },
       {
         "title": "Performance summaries",
@@ -105,11 +105,11 @@
   "faq": [
     {
       "question": "What does the generated image look like?",
-      "answer": "Toffu generates images that match your brand colors and messaging. You can see an example of the output at toffu.ai/use-cases/whatsapp-to-creative."
+      "answer": "It follows your brief: the product, the style, the colors and the format. The image on this page is an example. If the first one misses, say what to change."
     },
     {
       "question": "Can I request changes before it goes live?",
-      "answer": "Yes. The creative is always uploaded paused. Review it in chat, request changes, and approve when ready."
+      "answer": "Yes. Review the image and copy in the chat and ask for changes. Ask for the ad to be created paused, so nothing spends before you check it."
     },
     {
       "question": "Does it work for both Facebook and Instagram?",
@@ -121,7 +121,7 @@
     },
     {
       "question": "Is the creative uploaded automatically?",
-      "answer": "No. You approve it in chat first. Only then does Toffu upload it to your Meta Ads account."
+      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask."
     },
     {
       "question": "Can I use my own images?",
@@ -130,7 +130,7 @@
   ],
   "finalCta": {
     "title": "Your next Meta creative is one message away.",
-    "subhead": "Right now you're opening Canva, downloading files, and uploading to Ads Manager. Toffu does all of that from a single WhatsApp message."
+    "subhead": "Send the brief from your phone, check the image and the copy, and approve the upload in the same chat."
   },
   "seo": {
     "title": "Create Meta Ad Creatives from WhatsApp | Toffu AI",

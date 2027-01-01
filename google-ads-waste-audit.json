@@ -93,7 +93,7 @@
       },
       {
         "title": "Reallocate to winners",
-        "desc": "Freed budget gets shifted toward campaigns and ad groups that are actually converting. You approve before any budget moves."
+        "desc": "Freed budget gets shifted toward campaigns and ad groups that are actually converting. By default, each budget change waits for your approval."
       },
       {
         "title": "Flag low Quality Score issues",
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "Do I need to stop using Google Ads Manager?",
-      "answer": "No. Toffu connects to your existing Google Ads account via OAuth. You keep using Google Ads exactly as before. Toffu reads your data, finds waste, and makes changes only when you approve them."
+      "answer": "No. Toffu connects to your existing Google Ads account via OAuth. You keep using Google Ads exactly as before. Toffu reads your data, finds waste, and by default asks for your approval before each change."
     },
     {
       "question": "How long does the audit take?",
@@ -116,7 +116,7 @@
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
-      "answer": "Never without your permission. The audit shows you what's wrong and recommends fixes. If you want Toffu to execute a change, you explicitly tell it to. Nothing happens behind your back."
+      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card with the exact change and waits. Two exceptions: approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. Keep scheduled audits read-only: tell the task to report, not to change."
     },
     {
       "question": "What does it cost?",

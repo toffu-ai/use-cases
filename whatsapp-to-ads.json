@@ -6,7 +6,7 @@
   "hero": {
     "headline": "Launch campaigns from WhatsApp.",
     "headlineMuted": "Write a message. Get a creative. Approve it and go live.",
-    "subhead": "Tell Toffu what you want to advertise. It builds the creative or campaign, and pushes it live to Meta or Google Ads. No dashboards. No back and forth. Just chat."
+    "subhead": "Tell Toffu what you want to advertise. It builds the creative or campaign, and asks for your approval before it changes your Meta or Google Ads account. The chat below is an illustration with an invented product."
   },
   "demo": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "role": "assistant",
-      "content": "**Meta Ad Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now | Landing page: yourdomain.com/new-arrivals\n\nAd uploaded to your Meta Ads account. Paused for your review.\n\nSay \"go live\" and I'll activate it.",
+      "content": "**Meta Ad Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now | Landing page: yourdomain.com/new-arrivals\n\nThe ad is in your Meta Ads account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
       "delay": 3800
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "role": "assistant",
-      "content": "**Google Search Campaign Ready**\n\nCampaign: \"New Product Launch\"\nBudget: $50/day | Targeting: United States | Bidding: Maximize Conversions\n\n**Ad Group: New Arrivals**\n- 8 keywords (EXACT + PHRASE): \"new arrivals\", \"shop new collection\", \"latest drop\" and 5 more\n- 3 headlines: \"Our Newest Drop Is Here\", \"Just Launched. Free Shipping.\", \"Shop New Arrivals Now\"\n- 2 descriptions: \"Discover our newest product. Free shipping over $50.\" | \"Just launched. Limited stock. Shop now.\"\n\nCampaign is paused for your review.\n\nSay \"go live\" and I'll enable it.",
+      "content": "**Google Search Campaign Ready**\n\nCampaign: \"New Product Launch\"\nBudget: $50/day | Targeting: United States | Bidding: Maximize Conversions\n\n**Ad Group: New Arrivals**\n- 8 keywords (EXACT + PHRASE): \"new arrivals\", \"shop new collection\", \"latest drop\" and 5 more\n- 3 headlines: \"Our Newest Drop Is Here\", \"Just Launched. Free Shipping.\", \"Shop New Arrivals Now\"\n- 2 descriptions: \"Discover our newest product. Free shipping over $50.\" | \"Just launched. Limited stock. Shop now.\"\n\nThe campaign is in your account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
       "delay": 9400
     }
   ],
@@ -64,7 +64,7 @@
       },
       {
         "title": "Go live",
-        "desc": "Approve and Toffu pushes it live to Meta Ads or Google Ads. You stay in WhatsApp the entire time."
+        "desc": "Toffu sends the change with two buttons, Approve and Cancel. Tap Approve, and it goes to Meta Ads or Google Ads."
       }
     ]
   },
@@ -90,7 +90,7 @@
       },
       {
         "title": "Review before launch",
-        "desc": "Everything is created paused. You review the full setup, approve it, and only then does it go live. You stay in control."
+        "desc": "Ask for the campaign to be created paused. Check the setup, then tell Toffu to launch it and approve that change."
       },
       {
         "title": "Iterate in chat",
@@ -100,16 +100,16 @@
   },
   "afterSection": {
     "kicker": "AFTER YOU LAUNCH",
-    "title": "Toffu keeps watching.",
-    "subhead": "Once your campaign is live, Toffu monitors performance and surfaces issues before they become expensive.",
+    "title": "Ask for the results in the same chat.",
+    "subhead": "Ask when you want an answer, or schedule a check. WhatsApp lets Toffu write freely only within 24 hours of your last message. After that, a scheduled report can come by Slack or email.",
     "items": [
       {
         "title": "Spend anomalies",
-        "desc": "If a campaign suddenly overspends or goes to zero, Toffu flags it in WhatsApp before you notice it in the platform."
+        "desc": "Schedule a daily spend check. Toffu tells you when a campaign overspends or drops to zero."
       },
       {
-        "title": "Creative fatigue alerts",
-        "desc": "When frequency climbs and CTR drops, Toffu tells you which ad is tired and suggests what to replace it with."
+        "title": "Creative fatigue checks",
+        "desc": "Schedule a check on frequency and CTR. Toffu names the ad that is tired and suggests a replacement."
       },
       {
         "title": "Performance summaries",
@@ -120,7 +120,7 @@
   "faq": [
     {
       "question": "Which ad platforms does this work with?",
-      "answer": "Meta Ads (Facebook and Instagram) and Google Ads (Search and Performance Max). More platforms coming."
+      "answer": "This page shows Meta Ads and Google Ads. The WhatsApp chat is the same agent as the web app, so it also reaches the other ad accounts you connect, such as TikTok, LinkedIn and Microsoft Ads."
     },
       {
       "question": "Do I need to know how to use Meta or Google Ads?",
@@ -128,7 +128,7 @@
     },
     {
       "question": "Does the campaign go live automatically?",
-      "answer": "No. Everything is created paused. You review the full setup in chat and approve before anything goes live."
+      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Ask for the campaign to be created paused, so nothing spends before you check it. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask."
     },
     {
       "question": "Can I edit the campaign after it's created?",
@@ -136,11 +136,11 @@
     },
     {
       "question": "How does Toffu generate the visual for Meta ads?",
-      "answer": "Toffu generates the image based on your brief using AI, matching your brand colors and messaging. You can approve or ask for changes before it's uploaded."
+      "answer": "It generates the image with AI from your brief: the product, the style, the colors and the format. You can ask for changes before it is uploaded."
     },
     {
       "question": "Is my ad account data safe?",
-      "answer": "Toffu connects via official APIs with read and write permissions you control. Nothing is shared or stored beyond what's needed to execute the task."
+      "answer": "Toffu connects through the platforms' official APIs, and you choose which accounts it may use. Data is encrypted in transit and at rest. The details are on toffu.ai/trust-center."
     }
   ],
   "finalCta": {

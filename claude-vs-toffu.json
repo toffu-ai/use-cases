@@ -44,7 +44,7 @@
       },
       {
         "title": "Guardrails you write",
-        "desc": "What a connector may change depends on the connector. In Toffu every change to an ad account waits for your approval first."
+        "desc": "What a connector may change depends on the connector. In the Toffu chat, a change to an ad account waits for your approval by default."
       },
       {
         "title": "No checks between chats",
@@ -112,7 +112,7 @@
     },
     {
       "question": "Does Toffu make changes automatically?",
-      "answer": "No. Toffu always shows you what it plans to do and asks for approval before executing anything. You stay in control."
+      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card with the exact change and waits. Two exceptions: approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. To decide first, tell the task to report, not to change."
     },
     {
       "question": "How long does setup take?",

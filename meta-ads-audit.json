@@ -85,11 +85,11 @@
     "items": [
       {
         "title": "Pause wasted ad sets",
-        "desc": "Ad sets with spend and zero purchases get flagged. Toffu pauses them across all campaigns at once."
+        "desc": "Ad sets with spend and zero purchases get flagged. Ask, and Toffu prepares one change that pauses them across campaigns, for you to approve."
       },
       {
         "title": "Reallocate to winners",
-        "desc": "Spend gets shifted from underperformers to the ad sets actually converting. You approve before any budget moves."
+        "desc": "Spend gets shifted from underperformers to the ad sets actually converting. By default, each budget change waits for your approval."
       },
       {
         "title": "Flag fatigued audiences",
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "Do I need to stop using Meta Ads Manager?",
-      "answer": "No. Toffu connects to your existing Meta Ads account via OAuth. You keep using Ads Manager exactly as before. Toffu just reads your data, finds waste, and can make changes you approve."
+      "answer": "No. Toffu connects to your existing Meta Ads account via OAuth. You keep using Ads Manager exactly as before. Toffu reads your data, finds waste, and by default asks for your approval before each change."
     },
     {
       "question": "How long does the audit take?",
@@ -116,7 +116,7 @@
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
-      "answer": "Never without your permission. The audit shows you what's wrong and recommends fixes. If you want Toffu to execute a fix, you explicitly tell it to. Nothing happens behind your back."
+      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card with the exact change and waits. Two exceptions: approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. Keep scheduled audits read-only: tell the task to report, not to change."
     },
     {
       "question": "What does it cost?",

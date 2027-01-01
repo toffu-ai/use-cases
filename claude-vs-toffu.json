@@ -6,7 +6,7 @@
   "hero": {
     "headline": "Claude is smart. Toffu is built for your campaigns.",
     "headlineMuted": "Sign in to your accounts and ask.",
-    "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval."
+    "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
     {

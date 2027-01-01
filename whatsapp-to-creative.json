@@ -21,12 +21,12 @@
     },
     {
       "role": "tool",
-      "content": "Uploading to Meta Ads account...",
+      "content": "Writing the headline and copy...",
       "delay": 2200
     },
     {
       "role": "assistant",
-      "content": "**Meta Ad Creative Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now\n\nThe ad is in your Meta Ads account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
+      "content": "**Meta Ad Creative Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now\n\nI need your approval to create this ad in your Meta Ads account, paused.\n\n[Approve] [Cancel]",
       "imageUrl": "https://i.toffu.ai/m7k3lkbx.png",
       "delay": 3800
     }
@@ -37,7 +37,7 @@
   },
   "howItWorks": {
     "kicker": "HOW IT WORKS",
-    "title": "From brief to live creative in three steps.",
+    "title": "From brief to uploaded creative in three steps.",
     "steps": [
       {
         "title": "Describe your ad",
@@ -71,7 +71,7 @@
       },
       {
         "title": "Uploaded directly to Meta",
-        "desc": "No downloading, no uploading manually. Toffu pushes the creative straight to your Meta Ads account."
+        "desc": "No downloading, no uploading manually. Approve, and Toffu sends the creative to your Meta Ads account."
       },
       {
         "title": "Review before it goes live",
@@ -121,7 +121,7 @@
     },
     {
       "question": "Is the creative uploaded automatically?",
-      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask."
+      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. Tell it to report, not to change."
     },
     {
       "question": "Can I use my own images?",

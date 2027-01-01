@@ -48,7 +48,7 @@
       },
       {
         "title": "No checks between chats",
-        "desc": "Claude works when you open a chat. Toffu runs daily or weekly checks on its own and tells you when something breaks."
+        "desc": "Claude works when you open a chat. Toffu runs the daily or weekly checks you schedule and tells you when something breaks."
       },
       {
         "title": "One workspace per client",
@@ -112,7 +112,7 @@
     },
     {
       "question": "Does Toffu make changes automatically?",
-      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card with the exact change and waits. Two exceptions: approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. To decide first, tell the task to report, not to change."
+      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card that describes the change and waits. An admin can limit approvals or turn them off. Scheduled tasks and requests by email, Monday or Asana do not stop to ask. To decide first, tell a scheduled task to report, not to change."
     },
     {
       "question": "How long does setup take?",

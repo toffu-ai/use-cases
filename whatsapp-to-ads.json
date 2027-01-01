@@ -21,17 +21,17 @@
     },
     {
       "role": "tool",
-      "content": "Uploading ad to Meta Ads...",
+      "content": "Writing the ad...",
       "delay": 2200
     },
     {
       "role": "assistant",
-      "content": "**Meta Ad Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now | Landing page: yourdomain.com/new-arrivals\n\nThe ad is in your Meta Ads account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
+      "content": "**Meta Ad Ready**\n\nHeadline: \"Our Newest Drop Is Here\"\nPrimary text: \"Just launched. Designed for everyday use. Free shipping over $50. Limited stock available.\"\nCTA: Shop Now | Landing page: yourdomain.com/new-arrivals\n\nI need your approval to create this ad in your Meta Ads account, paused.\n\n[Approve] [Cancel]",
       "delay": 3800
     },
     {
       "role": "user",
-      "content": "Now create a Google search campaign for the same product, $50/day, targeting the US",
+      "content": "Approve. Now create a Google search campaign for the same product, $50/day, targeting the US",
       "delay": 6000
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "role": "assistant",
-      "content": "**Google Search Campaign Ready**\n\nCampaign: \"New Product Launch\"\nBudget: $50/day | Targeting: United States | Bidding: Maximize Conversions\n\n**Ad Group: New Arrivals**\n- 8 keywords (EXACT + PHRASE): \"new arrivals\", \"shop new collection\", \"latest drop\" and 5 more\n- 3 headlines: \"Our Newest Drop Is Here\", \"Just Launched. Free Shipping.\", \"Shop New Arrivals Now\"\n- 2 descriptions: \"Discover our newest product. Free shipping over $50.\" | \"Just launched. Limited stock. Shop now.\"\n\nThe campaign is in your account, paused.\n\nSay \"go live\" and I'll ask you to approve it.",
+      "content": "**Google Search Campaign Ready**\n\nCampaign: \"New Product Launch\"\nBudget: $50/day | Targeting: United States | Bidding: Maximize Conversions\n\n**Ad Group: New Arrivals**\n- 8 keywords (EXACT + PHRASE): \"new arrivals\", \"shop new collection\", \"latest drop\" and 5 more\n- 3 headlines: \"Our Newest Drop Is Here\", \"Just Launched. Free Shipping.\", \"Shop New Arrivals Now\"\n- 2 descriptions: \"Discover our newest product. Free shipping over $50.\" | \"Just launched. Limited stock. Shop now.\"\n\nI need your approval to create this campaign in your Google Ads account, paused.\n\n[Approve] [Cancel]",
       "delay": 9400
     }
   ],
@@ -63,7 +63,7 @@
         "desc": "Toffu generates the full campaign or ad creative. Keywords, headlines, descriptions, visuals. Everything ready for review."
       },
       {
-        "title": "Go live",
+        "title": "Approve",
         "desc": "Toffu sends the change with two buttons, Approve and Cancel. Tap Approve, and it goes to Meta Ads or Google Ads."
       }
     ]
@@ -128,11 +128,11 @@
     },
     {
       "question": "Does the campaign go live automatically?",
-      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Ask for the campaign to be created paused, so nothing spends before you check it. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask."
+      "answer": "Not by default. Toffu asks first, with Approve and Cancel buttons in WhatsApp. Ask for the campaign to be created paused, so nothing spends before you check it. Approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. Tell it to report, not to change."
     },
     {
       "question": "Can I edit the campaign after it's created?",
-      "answer": "Yes. Just say what you want to change in WhatsApp. Toffu updates the campaign directly on the platform."
+      "answer": "Yes. Just say what you want to change in WhatsApp. Toffu updates the campaign on the platform after you approve."
     },
     {
       "question": "How does Toffu generate the visual for Meta ads?",

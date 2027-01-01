@@ -85,11 +85,11 @@
     "items": [
       {
         "title": "Pause wasted campaigns",
-        "desc": "Campaigns with spend and zero leads get flagged. Ask, and Toffu prepares one change that pauses them across campaign groups, for you to approve."
+        "desc": "Campaigns with spend and zero leads get flagged. Ask, and Toffu pauses them across campaign groups after you approve."
       },
       {
         "title": "Reallocate to winners",
-        "desc": "Spend gets shifted from underperformers to the campaigns actually generating leads. By default, each budget change waits for your approval."
+        "desc": "Spend gets shifted from underperformers to the campaigns actually generating leads. By default, no budget moves before you approve."
       },
       {
         "title": "Fix narrow audiences",
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "Do I need to stop using LinkedIn Campaign Manager?",
-      "answer": "No. Toffu connects to your existing LinkedIn Ads account via OAuth. You keep using Campaign Manager exactly as before. Toffu reads your data, finds waste, and by default asks for your approval before each change."
+      "answer": "No. Toffu connects to your existing LinkedIn Ads account via OAuth. You keep using Campaign Manager exactly as before. Toffu reads your data, finds waste, and by default asks for your approval before it changes anything. One approval can cover all the changes in a request."
     },
     {
       "question": "How long does the audit take?",
@@ -116,7 +116,7 @@
     },
     {
       "question": "Will Toffu make changes to my account automatically?",
-      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card with the exact change and waits. Two exceptions: approvals can be turned off for the whole workspace, and a scheduled task does not stop to ask. Keep scheduled audits read-only: tell the task to report, not to change."
+      "answer": "Not by default. When you ask for a change in the chat, Toffu shows an approval card that describes the change and waits. An admin can limit approvals or turn them off. Scheduled tasks and requests by email, Monday or Asana do not stop to ask. Keep scheduled audits read-only: tell the task to report, not to change."
     },
     {
       "question": "What does it cost?",

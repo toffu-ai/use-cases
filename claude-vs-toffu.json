@@ -6,7 +6,7 @@
   "hero": {
     "headline": "Claude is smart. Toffu is built for your campaigns.",
     "headlineMuted": "Sign in to your accounts and ask.",
-    "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval."
+    "subhead": "You can wire Claude to your ad accounts with connectors, then add the rules, memory and checks yourself. Toffu comes with Google Ads, Meta and GA4 ready to work. Ask what to fix. It fixes it, with your approval. The demo below is an illustration with invented numbers, not a real account."
   },
   "demo": [
     {
@@ -44,7 +44,7 @@
       },
       {
         "title": "Guardrails you write",
-        "desc": "What a connector may change depends on the connector. In Toffu every change to an ad account waits for your approval first."
+        "desc": "What a connector may change depends on the connector. By default, Toffu asks for approval in chat before it starts changing an ad account."
       },
       {
         "title": "No checks between chats",
@@ -97,7 +97,7 @@
       },
       {
         "title": "Ongoing monitoring",
-        "desc": "Set up daily or weekly checks. Toffu alerts you when something breaks before you notice it in the numbers."
+        "desc": "Set up daily or weekly checks. Toffu alerts you when a check finds a problem."
       }
     ]
   },
@@ -112,7 +112,7 @@
     },
     {
       "question": "Does Toffu make changes automatically?",
-      "answer": "No. Toffu always shows you what it plans to do and asks for approval before executing anything. You stay in control."
+      "answer": "Not in chat, by default: Toffu shows the change and asks first. Scheduled tasks run without that question, and an admin can stop them from making changes."
     },
     {
       "question": "How long does setup take?",
